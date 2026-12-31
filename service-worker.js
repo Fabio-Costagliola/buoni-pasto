@@ -1,5 +1,5 @@
 // 🔥 CAMBIA LA VERSIONE OGNI VOLTA CHE FAI UNA MODIFICA
-const VERSION = "v1.0.21";
+const VERSION = "v1.0.22";
 
 const CACHE_NAME = `buoni-pasto-cache-${VERSION}`;
 
